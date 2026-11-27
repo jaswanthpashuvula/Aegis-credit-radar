@@ -27,3 +27,15 @@ python3 python/stress_and_pitch.py
 ```bash
 open output_memos/LUMN_Executive_Alert_Memo.pdf
 ```
+
+## Power BI Executive War-Room Dashboard
+
+### Screen 1: Portfolio Covenant Headroom & Breach Alert Matrix (PE & LevFin View)
+![Screen 1: Portfolio Covenant Headroom & Breach Alert Matrix (PE & LevFin View)](powerbi/Screenshot%202026-11-28%20at%201.28.15%E2%80%AFAM.png)
+
+### Screen 2: Hedge Fund Distressed Short & Restructuring Quadrant
+![Screen 2: Hedge Fund Distressed Short & Restructuring Quadrant](powerbi/Screenshot%202026-11-28%20at%201.28.25%E2%80%AFAM.png)
+
+### Screen 3: 2026–2030 Debt Maturity Waterfall (Floating SOFR vs. Fixed Notes)
+![Screen 3: 2026–2030 Debt Maturity Waterfall (Floating SOFR vs. Fixed Notes)](powerbi/Screenshot%202026-11-28%20at%201.42.40%E2%80%AFAM.png)
+
