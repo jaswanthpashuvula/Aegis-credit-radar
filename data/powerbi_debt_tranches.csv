@@ -1,0 +1,13 @@
+tranche_id,ticker,instrument_name,principal_mm,rate_type,base_spread_or_coupon,maturity_year,seniority_rank
+1,CCL,Term Loan B (SOFR+300),11500.0,FLOATING,0.03,2028,1
+2,CCL,Senior Unsecured Notes,17200.0,FIXED,0.06,2027,2
+3,WBD,Revolving & Term Facility,12000.0,FLOATING,0.0225,2027,1
+4,WBD,Senior Fixed Notes,28500.0,FIXED,0.051,2029,2
+5,LUMN,Super-Priority Term Loan,7400.0,FLOATING,0.0425,2028,1
+6,LUMN,Legacy Senior Notes,11200.0,FIXED,0.068,2027,2
+7,AMC,First Lien Term Loan,2100.0,FLOATING,0.045,2027,1
+8,AMC,Second Lien Sub Notes,2300.0,FIXED,0.075,2026,2
+9,BHC,Senior Secured Term Loan,6800.0,FLOATING,0.0375,2027,1
+10,BHC,Senior Secured Notes,9100.0,FIXED,0.0625,2028,2
+11,UAL,MileagePlus Term Loan,6500.0,FLOATING,0.0275,2028,1
+12,UAL,Aircraft EETC Fixed Debt,21000.0,FIXED,0.048,2030,2

@@ -1,0 +1,7 @@
+ticker,company_name,sector,credit_rating,ebitda_mm,total_debt_mm,floating_debt_mm,nearest_maturity_wall,current_net_leverage,covenant_limit,breach_probability_pct,stressed_interest_cov,active_mode,strategic_signal
+LUMN,Lumen Technologies,Telecom Infrastructure,CCC+,2196.0,18600.0,7400.0,2027,8.02,5.75,100.0,1.2,IB_LEVFIN,PITCH REFINANCING / LIABILITY MGMT
+WBD,Warner Bros. Discovery,Media & Telecom,BB+,7793.0,40500.0,12000.0,2027,4.76,4.5,100.0,2.65,IB_LEVFIN,PITCH REFINANCING / LIABILITY MGMT
+AMC,AMC Entertainment,Consumer & Media,CCC,792.7,4400.0,2100.0,2026,4.6,6.0,11.2,1.68,IB_LEVFIN,MONITOR MATURITY WALL
+CCL,Carnival Corporation,Travel & Leisure,B+,7292.0,28700.0,11500.0,2027,3.77,5.25,1.6,2.92,IB_LEVFIN,MONITOR MATURITY WALL
+UAL,United Airlines Holdings,Aviation & Industrials,BB-,7042.0,27500.0,6500.0,2028,1.82,4.0,0.1,3.72,IB_LEVFIN,MONITOR MATURITY WALL
+BHC,Bausch Health Companies,Healthcare & Pharma,B-,4171.0,15900.0,6800.0,2027,3.22,5.5,0.0,2.8,IB_LEVFIN,MONITOR MATURITY WALL

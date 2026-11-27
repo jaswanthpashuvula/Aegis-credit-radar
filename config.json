@@ -1,0 +1,8 @@
+{
+  "active_mode": "IB_LEVFIN",
+  "modes": ["IB_LEVFIN", "PE_PORTFOLIO", "HEDGE_FUND_SHORT"],
+  "sofr_base_rate": 0.045,
+  "stress_rate_shock_bps": 200,
+  "ebitda_haircut_pct": 0.15,
+  "breach_alert_threshold": 0.65
+}
